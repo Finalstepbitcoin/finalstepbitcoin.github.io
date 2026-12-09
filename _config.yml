@@ -1,0 +1,6 @@
+# Configurazione di GitHub Pages (Jekyll).
+# Le cartelle che iniziano col punto di solito non vengono pubblicate:
+# .well-known serve alla Lightning address plak@finalstepbitcoin.com
+# (file .well-known/lnurlp/plak, rimando al wallet BitBox, 09/12/2026).
+include:
+  - .well-known
